@@ -1,0 +1,1 @@
+# VOXHAND-AI-Gesture-to-Speech-Platform
